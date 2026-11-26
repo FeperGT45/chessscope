@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+engine/
+dist/
+.env
+.env.*
+*.npz
+*.pyc
